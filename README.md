@@ -7,7 +7,7 @@
 
 ---
 
-### 🏠 The home lab
+### 🏠 The Homelab
 Two machines running around 40 containers between them, all managed by me:
 
 - **Raspberry Pi 5** – media automation, monitoring, DNS ad-blocking and smart-home sensors
