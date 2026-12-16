@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm James 👋</h1>
+<h1 align="center">Hi, I'm James</h1>
 <p align="center">I build self-hosted apps and run my own home lab, from Raspberry Pi to Proxmox.</p>
 
 <p align="center">
